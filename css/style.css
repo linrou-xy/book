@@ -1,0 +1,95 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    color: #202821;
+    font-family: "Microsoft YaHei", Arial, sans-serif;
+    line-height: 1.7;
+}
+
+.wrap {
+    width: 90%;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.site-header {
+    border-bottom: 1px solid #dce2dc;
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px 24px;
+    padding: 16px 0;
+}
+
+.site-name {
+    color: #263f30;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav a {
+    display: inline-block;
+    margin-right: 14px;
+    color: #445048;
+    text-decoration: none;
+}
+
+nav a:last-child {
+    margin-right: 0;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+    color: #21613c;
+    text-decoration: underline;
+    text-underline-offset: 5px;
+}
+
+h1 {
+    margin: 30px 0 6px;
+    font-size: 32px;
+    line-height: 1.35;
+}
+
+.intro {
+    margin: 0 0 22px;
+}
+
+figure {
+    margin: 0;
+}
+
+img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 2 / 1;
+    object-fit: cover;
+}
+
+figcaption {
+    margin-top: 8px;
+    color: #445048;
+    font-size: 14px;
+}
+
+main.wrap {
+    padding-bottom: 20px;
+}
+
+@media (max-width: 540px) {
+    h1 {
+        font-size: 26px;
+    }
+
+    img {
+        aspect-ratio: 4 / 3;
+    }
+}
